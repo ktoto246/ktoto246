@@ -1,77 +1,26 @@
-# Здарова! Я Кирилл Шепелев 👋
+# Кирилл Шепелев
 
-![](https://komarev.com/ghpvc/?username=ktoto246&color=blueviolet&style=for-the-badge&label=ПРОСМОТРОВ+ПРОФИЛЯ)
+Разрабатываю настольные приложения на C# и WPF, веб-приложения и API на ASP.NET Core. Для мобильных клиентов использую Flutter и Dart.
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=239120&center=false&vCenter=false&width=600&lines=Fullstack+.NET+Developer;WPF+%7C+ASP.NET+Core+%7C+Flutter;Code.+Optimize.+Repeat." alt="Typing SVG" /></a>
+## Избранные проекты
 
-Пишу рабочий и оптимизированный код, проектирую архитектуру с нуля. Не ограничиваюсь одной платформой: разрабатываю REST API на **ASP.NET Core**, собираю клиент-серверные десктоп-приложения на **WPF**, пишу мобильные клиенты на **Flutter/Dart** и делаю веб-интерфейсы.
+### [Система инвентаризации оборудования](https://github.com/ktoto246/Course-Projects/blob/main/WPF/Diploma-Technical-Equipment-Management/README.md)
 
-Летом планирую плотно кодить, развивать текущие проекты и выкатывать новые релизы.
+Дипломное приложение для учёта оборудования. В нём можно вести реестр техники, отслеживать перемещения и ремонты, анализировать состояние оборудования и расходы на ремонт, выгружать данные в Excel.
 
----
+**Стек** — C#, WPF, .NET 8, EF Core, SQL Server.
 
-### 🛠 Технологический стек
+### [Messenger](https://github.com/ktoto246/Messenger#readme)
 
-**Бэкенд и Базы данных:**
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=.net&logoColor=white)
-![MicrosoftSQLServer](https://img.shields.io/badge/MS%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+Мессенджер, который разрабатываем вдвоём. Поддерживает обмен сообщениями в реальном времени, групповые чаты и локальное кэширование.
 
-**Мобильная разработка и Веб:**
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+**Стек** — Flutter, Dart, ASP.NET Core, SignalR, EF Core, SQL Server.
 
-**Десктоп и Инструменты:**
-![WPF](https://img.shields.io/badge/WPF-0078D7?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+### [Веб-проекты](https://github.com/ktoto246/Sites#readme)
 
----
+Подборка веб-приложений для учёта техники, складских операций и торговли. В репозитории есть исходный код и инструкции для локального запуска.
 
-### 🚀 Мои репозитории
+- [АгроСервис](https://github.com/ktoto246/Sites/blob/main/agro-service/README.md) — учёт сельхозтехники, ремонтов и запчастей на ASP.NET Core MVC.
+- [Семейный](https://github.com/ktoto246/Sites/blob/main/supermarket-sorting/README.md) — прототип приёмки, сортировки и контроля качества товаров на React и TypeScript.
 
-* 📂 **[Course-Projects](https://github.com/ktoto246/Course-Projects)**
-  Огромная база моих проектов на WPF и WinForms с интеграцией EF Core и MS SQL. Тут лежат тяжеловесы: ИС для учета гемокомпонентов, система инвентаризации (Диплом) и логистика Хлебокомбината.
-* 💬 **[Messenger](https://github.com/ktoto246/Messenger)**
-  Кастомное клиент-серверное приложение для обмена сообщениями. Разрабатываем вдвоем с напарником. Клиент написан на **Flutter/Dart**, бэкенд и база данных работают через API на C#. 
-* 🌐 **[Sites](https://github.com/ktoto246/Sites)**
-  Веб-разработка. Запушен сайт для дипломного проекта (фронт + API на ASP.NET Core).
-
----
-
-### 📊 Статистика и активность
-
-<!--START_SECTION:waka-->
-
-```txt
-From: 21 February 2026 - To: 30 October 2026
-
-Total Time: 34 hrs 30 mins
-
-C#           12 hrs 13 mins        >>>>>>>>>----------------   35.24 %
-Binary       4 hrs 32 mins         >>>----------------------   13.10 %
-JavaScript   2 hrs 38 mins         >>-----------------------   07.60 %
-Markdown     2 hrs 33 mins         >>-----------------------   07.37 %
-CSHTML       2 hrs 13 mins         >>-----------------------   06.43 %
-```
-
-<!--END_SECTION:waka-->
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ktoto246&show_icons=true&theme=tokyonight&locale=ru" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ktoto246&layout=compact&theme=tokyonight&locale=ru" alt="Top Languages" />
-</div>
-<br>
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ktoto246/ktoto246/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ktoto246/ktoto246/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ktoto246/ktoto246/output/github-contribution-grid-snake.svg">
-  </picture>
-</div>
-
----
-⚡ *Development isn't just my major — it's my mindset.*
+[Все учебные и дипломные проекты на WPF и Windows Forms](https://github.com/ktoto246/Course-Projects#readme)
